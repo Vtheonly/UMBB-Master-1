@@ -68,3 +68,4 @@ APDS/04_One_Million_Record_Streaming/large_products.csv
 APDS/07_Monthly_Sales_Forecasting/data/
 
 APDS/06_*/data/*.csv
+APDS/03_Student_Simulation_Analytics/results/report.txt

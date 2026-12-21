@@ -2,8 +2,11 @@ from datetime import date
 from statistics import mean, median, pstdev, stdev
 
 
-def calculate_age(birthdate, reference_date=None):
+def calculate_age(birthdate, reference_date=None, *, reference_year=None):
     """Return completed years, subtracting one if the birthday is still ahead."""
+    if reference_year is not None or isinstance(reference_date, int):
+        year = reference_year if reference_year is not None else reference_date
+        return year - birthdate.year
     today = date.today() if reference_date is None else reference_date
     if birthdate > today:
         raise ValueError("Birth date cannot be in the future")
