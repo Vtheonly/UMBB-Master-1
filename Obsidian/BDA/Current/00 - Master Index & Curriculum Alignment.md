@@ -53,6 +53,10 @@
 ### Module 08 — Practice & Curriculum Reference
 
 21. [[01 - Worked SQL & Relational Algebra Drills (Practice Bank)]] — All 20 RA-to-SQL examples, 30 Join & 10 Division drills (`Employees/Departments/Projects/WorksOn`), SQL best practices, plus a complete verification checklist mapping every TP 1–3 and TD 1–3 question.
+22. [[02 - SQL Tutorials 1 and 2 - Worked Solutions and Exam Review]]
+
+23. [[03 - Database Foundations - Practice Quiz]]
+
 
 ---
 
