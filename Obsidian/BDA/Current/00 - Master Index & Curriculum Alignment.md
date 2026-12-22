@@ -64,7 +64,7 @@
 
 ---
 
-## 3. Vault Audit: Prioritization, Redundancy Cleanup & Source Discrepancies
+## 3. Sources and Errata
 
 ### A. Source Prioritization Policy
 
@@ -75,26 +75,7 @@
    - Corrected the MySQL-centric claim that SQL lacks native `INTERSECT`, `EXCEPT`, and `FULL OUTER JOIN` (**PostgreSQL** supports all three natively).
    - Relocated the misplaced `DELIMITER //` section out of Query Optimization into Procedural SQL, moved `Database Classifications & Ecosystem` out of `10 - Views` into Module 07, and replaced all raw ASCII diagrams with Mermaid diagrams and tables.
 
-### B. Elimination of Redundant Condensed Notes (Zero Content Loss)
-
-Every sub-file in the original 179-file vault was audited line-by-line and its unique content merged into the 22 main notes before marking the redundant condensed copies for deletion:
-
-- `01 Fundamentals/01 - Foundations/01`–`11` $\to$ `01/01`
-- `01 Fundamentals/02 - Relational Algebra/01`–`04` & `09/01, 10, 14` $\to$ `01/02`
-- `01 Fundamentals/03 - Keys & Constraints/01`–`12` & `08 - Data Types/01` $\to$ `01/03`
-- `01 Fundamentals/05 - Relationships/01`–`09`, `06 - ER Modeling/01`–`05`, `Source TD Modèle E-A` $\to$ `01/04`
-- `01 Fundamentals/07 - Normalization/01`–`06`, `Source TD Dépendance Fonctionnelle` $\to$ `01/05`
-- `01 Fundamentals/09 - Joins/02`–`09, 11`–`13, 15` & `12 - Exercises/01`–`03` $\to$ `02/02` & `02/03`
-- `01 Fundamentals/10 - Views/01`–`02` $\to$ `03/01`
-- `05 PLSQL and Database Programming/01`–`07` & `05 PLSQL.md` $\to$ `03/02`, `03/03`, `03/04`
-- `02 Integrity Management/01`–`09` & `02 Integrity Management.md` $\to$ `04/01` & `04/02`
-- `03 Transactions and Security/01`–`09`, `04/Combined_Syntax.md` & `03 Transactions.md` $\to$ `05/01` & `05/02`
-- `04 Query Optimization and Processing/1`–`15`, `01/04 - Indexes/01`, `04 Query Optimization.md` $\to$ `06/01` & `06/02`
-- `10 - Views/11 - Database Classifications & Ecosystem/01`–`07` & `12/05` $\to$ `07/01`
-- `12 - Exercises/04, 06` $\to$ `08/01`
-- Duplicate archive/quiz files: `06 Exercises/Interview.md` (duplicate of `Exams/2008/2008 Control Dec 13`) and `Quiz/Chapter_01/Q3`–`Q10` (duplicates of `Quiz/01 Fundamentals/Q1`–`Q8`). `Exams/` (2008–2025) and unique `Quiz/` banks remain untouched as archival exam prep.
-
-### C. Source Discrepancy & Errata Log
+### B. Source Discrepancies and Errata
 
 1. **TP 1 Part O vs. Part D:** `O.5` (`teacher.salary < 0`), `O.6` (`UNIQUE class_name`), and `O.7` (`CHECK class_name`), plus `R.16` (`chk_student_age`), require adding/naming those constraints via `ALTER TABLE` first because Part D did not define them.
 2. **TP 1 Part Q Count:** Part Q expects `13` rows in `teacher_class`, whereas Part J inserts **14** pairs.
