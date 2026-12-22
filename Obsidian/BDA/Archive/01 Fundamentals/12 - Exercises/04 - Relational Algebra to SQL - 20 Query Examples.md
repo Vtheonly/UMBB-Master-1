@@ -57,7 +57,7 @@ SELECT * FROM Students WHERE Age > 21;
 SELECT Name FROM Students WHERE Major = 'CS';
 ```
 
-[[Qs5]] , [[Qs6]]
+*Practice questions 5 and 6*
 
 ## Set Operations
 
@@ -74,7 +74,7 @@ SELECT * FROM Students, Courses;
 SELECT * FROM Students CROSS JOIN Courses;
 ```
 
-[[Qs7]]
+*Practice question 7*
 
 ### 5. Union
 
@@ -89,7 +89,7 @@ UNION
 SELECT Name FROM Instructors;
 ```
 
-[[Qs8]]
+*Practice question 8*
 
 ### 6. Intersection
 
@@ -106,7 +106,7 @@ SELECT Name FROM Instructors;
 SELECT Name FROM Students WHERE Name IN (SELECT Name FROM Instructors);
 ```
 
-[[Qs9]]
+*Practice question 9*
 
 ### 7. Set Difference
 
@@ -123,7 +123,7 @@ SELECT CID FROM Enrollments;
 SELECT CID FROM Courses WHERE CID NOT IN (SELECT CID FROM Enrollments);
 ```
 
-[[Qs10]]
+*Practice question 10*
 
 ## Joins and Products
 
@@ -138,7 +138,7 @@ SELECT CID FROM Courses WHERE CID NOT IN (SELECT CID FROM Enrollments);
 SELECT * FROM Students NATURAL JOIN Enrollments;
 ```
 
-[[Qs11]]
+*Practice question 11*
 
 > [!WARNING] Natural Join in Production
 > Natural Join auto-matches columns by name and removes duplicates. Adding a same-named column to either table later (e.g., a `Notes` column on both) silently changes the join semantics and can break queries. Prefer explicit `JOIN ... ON ...` in production code.

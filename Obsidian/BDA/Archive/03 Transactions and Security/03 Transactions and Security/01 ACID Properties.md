@@ -19,7 +19,7 @@ Every DBMS transaction *must* guarantee these four properties:
 ### **I - Isolation**
 *   **Concept:** "Private Execution".
 *   **Explanation:** The intermediate state of a transaction is invisible to other transactions.
-*   **Implementation:** Achieved via **Locking** (See [[02_Concurrency_Control_and_Isolation]]).
+*   **Implementation:** Achieved via **Locking** (See [[02 Concurrency Control and Isolation]]).
 
 ### **D - Durability**
 *   **Concept:** "Written in Stone".

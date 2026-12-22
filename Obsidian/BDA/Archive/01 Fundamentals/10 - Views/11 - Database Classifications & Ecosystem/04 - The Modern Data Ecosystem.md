@@ -27,7 +27,7 @@ This model was born from a frustration among programmers called the **"Object-Re
     *   **No ORM Needed:** You don't need tools like Hibernate to map data.
 *   **Use Case:** Complex scientific modeling, CAD/CAM (Engineering design software), specific multimedia apps.
 *   **Examples:** ObjectDB, db4o, Versant.
-[[Qs15]]
+*Practice question 15*
 ### 3.3 Multimedia Databases
 *   **The Problem:** Standard databases handle text and numbers well. They are terrible at handling **BLOBs** (Binary Large Objects) like images, 4K video, or audio.
 *   **The Solution:** Specialized databases designed to store, retrieve, and *query* media.
@@ -132,4 +132,4 @@ Optimized for **relationships**.
 ## 6. Cloud & Multi-Model Databases
 *   **Cloud (DBaaS):** Amazon RDS, Google Firestore. The provider manages backups and scaling. You just use the API.
 *   **Multi-Model:** Modern databases are blurring lines. **ArangoDB** or **CosmosDB** let you use Key-Value, Graph, and Document models all in the *same* database engine. This reduces operational complexity (you only have to install one software).
-[[Advanced Database Systems]]
+*Related topic — Advanced Database Systems*

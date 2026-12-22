@@ -13,7 +13,7 @@ Rules defined at the schema level (`CREATE TABLE`) that are checked **before** d
 *   **CHECK:** A Boolean expression that must be true.
     *   *Example:* `CHECK (Salary > 0)`
     *   *Example:* `CHECK (Status IN ('Active', 'Inactive'))`
-[[Qs4]] 
+*Practice question 4*
 ## Implementation Example
 ```sql
 CREATE TABLE Students (
