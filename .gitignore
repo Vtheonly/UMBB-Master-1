@@ -13,3 +13,12 @@ __pycache__/
 !.env.example
 *.pem
 *.key
+
+# Local exports and editor state
+**/.smartexport/
+*.bak
+*.tmp
+*~
+*.log
+**/.obsidian/app.json
+**/.obsidian/appearance.json

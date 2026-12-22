@@ -20,4 +20,8 @@ Open each notebook in its own folder and run from the first cell. Keep Code and 
 - [Tutorial 03 · student simulation](APDS/03_Student_Simulation_Analytics/main.ipynb)
 - [Tutorial 05 · Titanic preprocessing and modeling](APDS/08_Data_Preprocessing_and_Modeling/notebooks/02_titanic_end_to_end_pipeline.ipynb)
 
-The numbered projects retain their imports and entry points. The combined tree uses the full lab snapshot 1b81012 and the two completed assignments from bedae7b. The assignment-only branch omitted unrelated courses intentionally. Earlier development notes and previous outputs remain in the lab history backup.
+## Instructor exercises
+
+The [APDS worksheets](APDS/Originals/) contain blanks for students to complete. The batch runner lists these separately. Fill in the missing steps in Jupyter before running them end to end.
+
+Run the [TAI exercises](TAI/Originals/) from Code with `python TAI/Originals/TP02_Exo05.py`, for example. These adaptations read shared course images and save results under `TAI/outputs/` in a folder named after each exercise. They work without a graphical desktop.

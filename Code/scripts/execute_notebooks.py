@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Headless end-to-end execution of every notebook in the repository.
+"""Headless end-to-end execution of the completed notebooks.
 
-Runs 100% of the ``.ipynb`` files (APDS + TAI) through
+Runs the APDS and TAI notebooks through
 ``jupyter nbconvert --execute`` in a temporary directory with the
 non-interactive ``MPLBACKEND=Agg`` backend, then verifies that no cell
 raised an exception and prints a per-notebook runtime summary.
@@ -10,7 +10,7 @@ Usage (from the repository root, with the repo .venv active):
 
     python scripts/execute_notebooks.py [--pattern TAI] [--keep]
 
-Exit code 0 only when every notebook executed without errors.
+Exit code 0 only when every selected notebook executed without errors.
 """
 
 from __future__ import annotations
@@ -36,7 +36,14 @@ def collect_notebooks(pattern: str | None) -> list[Path]:
     ]
     if pattern:
         nbs = [p for p in nbs if pattern in str(p.relative_to(REPO_ROOT))]
-    return nbs
+    worksheets = {
+        REPO_ROOT / "APDS/Originals/APDS_Tutorial06_EDA.ipynb",
+        REPO_ROOT / "APDS/Originals/APDS_Tutorial07_PCA_Feature_Selection_Pipeline.ipynb",
+    }
+    for p in nbs:
+        if p in worksheets:
+            print(f"Student worksheet with blanks (manual): {p.name}")
+    return [p for p in nbs if p not in worksheets]
 
 
 def execute_notebook(nb_path: Path, out_dir: Path) -> tuple[bool, float, int, int]:

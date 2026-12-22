@@ -1,5 +1,7 @@
 """TP2 super-resolution: bilinear 2x and contour stencils."""
 
+import shutil
+
 import cv2
 import numpy as np
 import pytest
@@ -107,11 +109,25 @@ def test_stencils_cascade_reaches_4x(lr_gray):
 # ---------------------------------------------------------------------------
 # discover_sr_triplets
 # ---------------------------------------------------------------------------
-def test_discover_sr_triplets_fallback(repo_root, images_dir, tmp_path):
-    """Without the official dataset, a deterministic 5-triplet demo is built."""
+def test_official_dataset(images_dir, tmp_path):
+    label, triplets = discover_sr_triplets(images_dir, tmp_path / "outputs")
+    assert label.startswith("Official dataset")
+    assert len(triplets) == 23
+    for index, group in enumerate(triplets, 1):
+        for path, size in zip(group, (512, 256, 128), strict=True):
+            assert path.stem.endswith(f"_{index}")
+            image = cv2.imread(str(path))
+            assert image is not None, path
+            assert image.shape[:2] == (size, size), path
+
+
+def test_discover_sr_triplets_fallback(images_dir, tmp_path):
+    """Exercise demo generation in isolation from the official dataset."""
+    isolated = tmp_path / "LabImages"
+    shutil.copytree(images_dir, isolated)
     outputs = tmp_path / "outputs"
-    label, triplets = discover_sr_triplets(images_dir, outputs)
-    assert "demonstration" in label.lower() or "official" in label.lower() or "consolidated" in label.lower()
+    label, triplets = discover_sr_triplets(isolated, outputs)
+    assert "demonstration" in label.lower()
     assert len(triplets) == 5
     for hr, l2, l4 in triplets:
         assert hr.exists() and l2.exists() and l4.exists()

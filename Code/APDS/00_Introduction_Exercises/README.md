@@ -7,7 +7,7 @@ heart-disease risk study into its professional roles.
 
 > **Source status.** The authoritative `TP1_Chapter_Introduction` handout
 > (1 p., IA2 - AP_DS 2025/2026) is archived in this repository at
-> `APDS/docs/TP1_Chapter_Introduction.pdf` (scanned print-to-PDF; text
+> [the TP1 handout](../../../Resources/APDS/TP/Enonces/APDS_TP01_Introduction.pdf) (scanned print-to-PDF; text
 > recovered by OCR). The five scenarios of Exercise 1, the hospital scenario
 > with its five specialist roles, tasks (a)–(e) and the two
 > critical-thinking questions of Exercise 2 are transcribed exactly from it.
