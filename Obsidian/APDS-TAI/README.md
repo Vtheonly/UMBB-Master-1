@@ -6,7 +6,7 @@ Obsidian study vaults for **UMBB Master 1** coursework — one subject per branc
 
 | Branch | Subject | What it holds |
 | :--- | :--- | :--- |
-| `image-processing-data-science` (this branch) | **APDS + TAI** — Image Processing and Data Science | The complete vault: notes, labs, quizzes, plugin toolchain |
+| `image-processing-data-science` | **APDS + TAI** — Image Processing and Data Science | The complete vault: notes, labs, quizzes, plugin toolchain |
 | [`networking`](https://github.com/Vtheonly/UMBB-Master-1/tree/networking) | **Réseaux** — Networking | Computer Networks course |
 | [`databases`](https://github.com/Vtheonly/UMBB-Master-1/tree/databases) | **BDA** — Databases | Advanced Databases course |
 
@@ -32,12 +32,11 @@ computational foundation:
   processing, mathematical morphology, contrast dynamics & Retinex, clustering &
   deep restoration, segmentation, super-resolution, worked exercises, and the full
   TP laboratory series
-- **Shared library core** (`Libraries/`) — 26 in-depth notes on NumPy, Pandas,
+- **Shared library core** (`Libraries/`) — 30 paired lessons on NumPy, Pandas,
   Matplotlib/Seaborn, OpenCV, SciPy, and Scikit-Learn, each paired with a `.5`
   exam-defense companion note, plus the 60-Second Recovery Sheet & 15-Minute
-  Motor Recall Protocol
-- **Quiz banks** (`Quiz/`) — one bank per Data Science chapter, per Image
-  Processing chapter (`Quiz/TAI/`), and per library note (`Quiz/Libraries/`)
+  Motor Recall Protocol. Lessons 27–30 cover the Titanic homework from EDA to model evaluation.
+- **Quiz banks** (`Quiz/`) — practice questions for data science, image processing and shared libraries.
 - **Plugin toolchain** (`.obsidian/plugins/focus-read-suite/`) — Focus Read Suite
   v2.0.0, the single consolidated plugin (focus timer, reading ruler, typography,
   note heatmap), enabled via `.obsidian/community-plugins.json`
