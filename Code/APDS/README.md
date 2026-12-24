@@ -31,7 +31,7 @@ end-to-end preprocessing and modeling pipeline.
   assignment (`df[col].fillna(..., inplace=True)`), no removed `labels=`
   boxplot argument (version-safe `tick_labels`/`labels` fallback).
 - **Generated artifacts** (`large_patients.csv`, `07/data/`) are git-ignored;
-  input data lives in `Resources/APDS/Datasets/` by project.
+  input data lives in `APDS/Datasets/` by project.
 - Unit tests for the Python modules live in `tests/test_apds_modules.py` at
   the repository root.
 

@@ -51,14 +51,31 @@ def test_expected_tai_lab_structure():
         "TAI/02_TP2_Noise_and_Spatial_Filtering",
         "TAI/03_TP2_Morphology_and_Contrast",
         "TAI/04_TP2_Super_Resolution",
-        "../Resources/TAI/Datasets/LabImages",
+        "TAI/Datasets/LabImages",
         "TAI/utils",
         "../Resources/TAI/TP",
-        "TAI/outputs",
     ]
     for rel in expected:
         assert (REPO_ROOT / rel).is_dir(), f"missing {rel}"
-    assert (REPO_ROOT / "TAI" / "outputs" / ".gitkeep").is_file()
+
+
+def test_bundled_apds_datasets():
+    import pandas as pd
+
+    data = REPO_ROOT / "APDS" / "Datasets"
+    expected = {
+        "Algerian_Companies_Dataset.csv": (5040, 15),
+        "01_Hospital_Data_Setup/patients.csv": (10, 6),
+        "06_Hospital_Department_Analytics/hospital_original.csv": (8, 7),
+        "06_Hospital_Department_Analytics/hospital_risk.csv": (8, 13),
+        "06_Hospital_Department_Analytics/city_summary.csv": (3, 4),
+        "08_Data_Preprocessing_and_Modeling/messy_medical.csv": (10, 6),
+        "08_Data_Preprocessing_and_Modeling/titanic_original_train.csv": (891, 12),
+        "08_Data_Preprocessing_and_Modeling/titanic_seaborn.csv": (891, 15),
+    }
+    for path, shape in expected.items():
+        assert pd.read_csv(data / path).shape == shape, path
+    assert (data / "02_Sales_Inventory_Pipeline/raw/data.txt").read_text().strip()
 
 
 def test_expected_tai_utils_modules():
@@ -132,7 +149,7 @@ def test_root_layout_contains_unified_files():
 def test_tai_images_deduplicated():
     import hashlib
 
-    images = [p for p in (REPO_ROOT.parent / "Resources" / "TAI" / "Datasets" / "LabImages").iterdir() if p.is_file()]
+    images = [p for p in (REPO_ROOT / "TAI" / "Datasets" / "LabImages").iterdir() if p.is_file()]
     hashes = set()
     for p in images:
         h = hashlib.sha256(p.read_bytes()).hexdigest()

@@ -54,15 +54,10 @@ Thumbs.db
 desktop.ini
 
 # --- TAI runtime generated outputs -------------------------------------
-# (Notebooks write their generated images here; they are never committed.
-# The .gitkeep exception keeps the directory itself tracked so a fresh
-# clone has the output root that TAI.utils.env_io.bootstrap() expects.)
-TAI/outputs/*
-!TAI/outputs/.gitkeep
+TAI/outputs/
 
 # --- APDS generated data / benchmark artifacts --------------------------
 APDS/02_Sales_Inventory_Pipeline/data/processed/*
-!APDS/02_Sales_Inventory_Pipeline/data/processed/.gitkeep
 APDS/04_One_Million_Record_Streaming/large_patients.csv
 APDS/04_One_Million_Record_Streaming/large_products.csv
 APDS/07_Monthly_Sales_Forecasting/data/

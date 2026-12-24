@@ -51,7 +51,7 @@ def test_bootstrap_resolves_all_dirs(repo_root, monkeypatch):
     monkeypatch.chdir(repo_root / "TAI" / "02_TP2_Noise_and_Spatial_Filtering" / "notebooks")
     root, images_dir, outputs_dir = env_io.bootstrap()
     assert root == repo_root.resolve()
-    assert images_dir == (repo_root.parent / "Resources" / "TAI" / "Datasets" / "LabImages").resolve()
+    assert images_dir == (repo_root / "TAI" / "Datasets" / "LabImages").resolve()
     assert outputs_dir == (repo_root / "TAI" / "outputs").resolve()
     assert images_dir.is_dir() and outputs_dir.is_dir()
     assert str(root) in sys.path

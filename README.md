@@ -4,14 +4,14 @@ Open [`Obsidian/APDS-TAI/`](Obsidian/APDS-TAI/) as a vault in Obsidian. Keep emb
 
 | Module | Resources | Code |
 | --- | --- | --- |
-| APDS | [Handouts and datasets](Resources/APDS/) | [Implementations](Code/APDS/) |
-| TAI | [Handouts and datasets](Resources/TAI/) | [Implementations](Code/TAI/) |
+| APDS | [Handouts](Resources/APDS/) | [Implementations](Code/APDS/) · [Datasets](Code/APDS/Datasets/) |
+| TAI | [Handouts](Resources/TAI/) | [Implementations](Code/TAI/) · [Datasets](Code/TAI/Datasets/) |
 
 ## Where to put new work
 
 - **Obsidian** holds personal notes, quizzes and their attachments.
-- **Resources** holds original documents and datasets. Use Cours, TD, TP, Tests, Examens, References or Datasets within the module. Keep statements in Enonces and answer keys in Corrections.
-- **Code** holds executable work. Put instructor starter files in Originals, completed exercises in Solutions, practical work in Labs, assignments in Homeworks and independent work in Projects. Preserve working project layouts.
+- **Resources** holds course documents and handouts. Create folders when adding material.
+- **Code** holds each module’s projects, instructor exercises in Originals and shared inputs in Datasets. Generated outputs stay local.
 
 ## Semester branches
 

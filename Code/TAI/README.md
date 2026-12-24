@@ -63,13 +63,13 @@ TAI/
 └── outputs/                               # runtime generated images (git-ignored, never committed)
 ```
 
-## Consolidated Image Dataset (`Resources/TAI/Datasets/LabImages/`)
+## Consolidated Image Dataset (`TAI/Datasets/LabImages/`)
 
 All TP1/TP2 images were merged into **one** SHA-256 deduplicated folder (40
 unique files — no duplicates, nothing lost). Mapping from the original course
 filenames:
 
-| Original file | Unified name in `Resources/TAI/Datasets/LabImages/` |
+| Original file | Unified name in `TAI/Datasets/LabImages/` |
 |---|---|
 | `Images/BoatsColor.bmp` | `tp1_exo2_boats_color.bmp` |
 | `Images/pepper.bmp` | `tp1_exo4_exo5_peppers_color.bmp` |
@@ -141,4 +141,4 @@ Unified conventions documented in the modules:
 
 ## Running the Labs
 
-See [lab setup](../README.md). Handouts, references and images live in [Resources](../../Resources/TAI/).
+See [lab setup](../README.md). Handouts and references live in [Resources](../../Resources/TAI/).

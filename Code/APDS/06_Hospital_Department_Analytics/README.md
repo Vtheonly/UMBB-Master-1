@@ -2,8 +2,10 @@
 
 Pandas indexing, risk scoring and pivot analytics on department data.
 
+Notebook 03 reads the [bundled tables](../Datasets/06_Hospital_Department_Analytics/) so you can run it independently. Notebook 02 writes local exports to `data/`.
+
 ## Contents
-- `data/hospital_original.csv` — source dataset (real project data).
+- [hospital_original.csv](../Datasets/06_Hospital_Department_Analytics/hospital_original.csv) — source dataset (real project data).
 - `data/hospital_risk.csv`, `data/city_summary.csv` — exports of notebook 02 (deterministically re-created on each run).
 - `notebooks/01_hospital_indexing_and_slicing.ipynb` — custom label index, `.loc` vs `.iloc`, boolean filtering, department subsetting.
 - `notebooks/03_hospital_matplotlib_vs_seaborn.ipynb` — Exercise 04: nine hospital charts (four Matplotlib: annotated bar, histogram with mean/median vlines and bin sensitivity, high-cost scatter, 1x3 shared-ylim panels; five Seaborn: barplot with hue, box + violin, correlation heatmap, pairplot, 2x2 overview dashboard), each rendered to memory and audited non-blank before being closed.

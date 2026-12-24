@@ -13,7 +13,16 @@ python scripts/check_wikilinks.py ../Obsidian/APDS-TAI
 jupyter lab
 ```
 
-Open each notebook in its own folder and run from the first cell. Keep Code and Resources together. The [APDS projects](APDS/) read [datasets](../Resources/APDS/Datasets/) by project name. The [TAI labs](TAI/) share [40 images](../Resources/TAI/Datasets/LabImages/). For TP3, start in the notebook directory. For batch execution use `python scripts/execute_notebooks.py` from Code.
+Open each notebook in its own folder and run from the first cell. The [APDS projects](APDS/) read [datasets](APDS/Datasets/) by project name. The [TAI labs](TAI/) share [40 images](TAI/Datasets/LabImages/). For TP3, start in the notebook directory. For batch execution use `python scripts/execute_notebooks.py` from Code.
+
+## Find the data from Code
+
+```bash
+find APDS/Datasets TAI/Datasets -type f | sort
+```
+
+- [APDS](APDS/Datasets/) includes patients, raw inventory, hospital tables, medical data, both Titanic CSVs and [Algerian companies](APDS/Datasets/Algerian_Companies_Dataset.csv). Scikit-learn supplies Iris and the breast cancer dataset offline. Projects 03, 04 and 07 generate their own records.
+- [TAI](TAI/Datasets/) includes the 40 shared lab images and the instructor image sets used by Originals.
 
 ## Confirmed homework
 

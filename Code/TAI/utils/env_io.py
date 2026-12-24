@@ -91,7 +91,7 @@ def bootstrap() -> tuple[Path, Path, Path]:
     Returns ``(repo_root, images_dir, outputs_dir)`` where
 
     * ``repo_root``   — the UMBB-Master-1 repository root (cloned on Colab),
-    * ``images_dir``  — ``<root>/../Resources/TAI/Datasets/LabImages`` (the single deduplicated dataset),
+    * ``images_dir``  — ``<root>/TAI/Datasets/LabImages`` (the single deduplicated dataset),
     * ``outputs_dir`` — ``<root>/TAI/outputs`` (created if missing; runtime
       generated images live here and are never committed).
 
@@ -102,14 +102,14 @@ def bootstrap() -> tuple[Path, Path, Path]:
     if str(root) not in sys.path:
         sys.path.insert(0, str(root))
 
-    images_dir = root.parent / "Resources" / "TAI" / "Datasets" / "LabImages"
+    images_dir = root / "TAI" / "Datasets" / "LabImages"
     outputs_dir = root / "TAI" / "outputs"
     outputs_dir.mkdir(parents=True, exist_ok=True)
 
     if not images_dir.is_dir():
         raise FileNotFoundError(
             f"TAI image dataset not found at {images_dir}. "
-            "Re-clone the repository or restore ../Resources/TAI/Datasets/LabImages/."
+            "Re-clone the repository or restore TAI/Datasets/LabImages/."
         )
     return root, images_dir, outputs_dir
 
@@ -118,9 +118,9 @@ def bootstrap() -> tuple[Path, Path, Path]:
 # Image I/O
 # ---------------------------------------------------------------------------
 def default_images_dir() -> Path:
-    """Return ``<repo>/../Resources/TAI/Datasets/LabImages`` resolved independently of the CWD."""
+    """Return ``<repo>/TAI/Datasets/LabImages`` resolved independently of the CWD."""
     root = ensure_repo_on_colab() if in_colab() else find_repo_root()
-    return root.parent / "Resources" / "TAI" / "Datasets" / "LabImages"
+    return root / "TAI" / "Datasets" / "LabImages"
 
 
 def load_image(
@@ -128,13 +128,13 @@ def load_image(
     flags: int = cv2.IMREAD_COLOR,
     images_dir: str | Path | None = None,
 ) -> np.ndarray:
-    """Load an image from ``../Resources/TAI/Datasets/LabImages`` with a CWD-independent absolute path.
+    """Load an image from ``TAI/Datasets/LabImages`` with a CWD-independent absolute path.
 
     Parameters
     ----------
-    filename   : file name inside the consolidated ``../Resources/TAI/Datasets/LabImages`` dataset.
+    filename   : file name inside the consolidated ``TAI/Datasets/LabImages`` dataset.
     flags      : OpenCV read flags (``cv2.IMREAD_COLOR`` by default).
-    images_dir : optional override (defaults to ``../Resources/TAI/Datasets/LabImages``).
+    images_dir : optional override (defaults to ``TAI/Datasets/LabImages``).
     """
     base = Path(images_dir) if images_dir is not None else default_images_dir()
     path = base / filename

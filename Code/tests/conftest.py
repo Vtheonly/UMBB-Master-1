@@ -25,9 +25,9 @@ def repo_root() -> Path:
 
 @pytest.fixture(scope="session")
 def images_dir(repo_root) -> Path:
-    d = repo_root.parent / "Resources" / "TAI" / "Datasets" / "LabImages"
+    d = repo_root / "TAI" / "Datasets" / "LabImages"
     if not d.is_dir():
-        pytest.skip("../Resources/TAI/Datasets/LabImages dataset not available")
+        pytest.skip("TAI/Datasets/LabImages dataset not available")
     return d
 
 

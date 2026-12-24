@@ -5,7 +5,7 @@ import sys
 import cv2
 
 MODULE = Path(__file__).resolve().parent.parent
-DATA = MODULE.parents[1] / "Resources" / "TAI" / "Datasets"
+DATA = MODULE / "Datasets"
 OUTPUT = MODULE / "outputs" / Path(sys.argv[0]).stem
 
 

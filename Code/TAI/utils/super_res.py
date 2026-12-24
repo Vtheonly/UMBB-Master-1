@@ -50,7 +50,7 @@ def discover_sr_triplets(images_dir: Path, outputs_dir: Path):
     images_dir = Path(images_dir)
     outputs_dir = Path(outputs_dir)
 
-    # Case A: official dataset already consolidated into ../Resources/TAI/Datasets/LabImages/
+    # Case A: official dataset already consolidated into TAI/Datasets/LabImages/
     hr_files = sorted(
         images_dir.glob("tp2_exo6_sr_hr_gt_512x512_*"),
         key=_numeric_suffix,
@@ -64,7 +64,7 @@ def discover_sr_triplets(images_dir: Path, outputs_dir: Path):
         key=_numeric_suffix,
     )
     if hr_files and len(hr_files) == len(lr256_files) == len(lr128_files):
-        return "Consolidated dataset in ../Resources/TAI/Datasets/LabImages", list(zip(hr_files, lr256_files, lr128_files))
+        return "Consolidated dataset in TAI/Datasets/LabImages", list(zip(hr_files, lr256_files, lr128_files))
 
     # Case B: extracted Images_TP2_EXO6_SR archive folder
     for base in (

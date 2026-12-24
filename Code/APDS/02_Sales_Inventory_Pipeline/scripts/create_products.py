@@ -13,7 +13,7 @@ from utils import clean_lines, parse_products, save_processed_data, Product
 def main():
     # Resolve the raw data path from the project directory (not the CWD), so
     # the script works from the repository root or any other directory.
-    raw_path = PROJECT_DIR.parents[2] / "Resources" / "APDS" / "Datasets" / PROJECT_DIR.name / "raw" / "data.txt"
+    raw_path = PROJECT_DIR.parent / "Datasets" / PROJECT_DIR.name / "raw" / "data.txt"
     if not raw_path.exists():
         print(f"[Error] Target data not found: {raw_path}")
         sys.exit(1)

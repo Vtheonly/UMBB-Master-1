@@ -133,9 +133,9 @@ def check_no_hardcoded_home(errors: list) -> None:
 
 
 def check_tai_images(errors: list) -> tuple[int, int]:
-    images_dir = REPO_ROOT.parent / "Resources" / "TAI" / "Datasets" / "LabImages"
+    images_dir = REPO_ROOT / "TAI" / "Datasets" / "LabImages"
     if not images_dir.is_dir():
-        errors.append("../Resources/TAI/Datasets/LabImages/ directory missing")
+        errors.append("TAI/Datasets/LabImages/ directory missing")
         return 0, 0
     files = [p for p in images_dir.iterdir() if p.is_file()]
     hashes = {}
@@ -195,7 +195,7 @@ def main() -> int:
 
     print("Repository verification report")
     print("=" * 60)
-    print(f"../Resources/TAI/Datasets/LabImages : {n_files} files, {n_hashes} unique SHA-256 hashes")
+    print(f"TAI/Datasets/LabImages : {n_files} files, {n_hashes} unique SHA-256 hashes")
     print(f"Notebooks  : {sum(1 for _ in iter_notebooks())} tracked notebooks checked")
     if errors:
         print(f"\nFAILED with {len(errors)} problem(s):")

@@ -4,7 +4,7 @@ Environment validation and first clinical-data ingestion.
 
 ## Contents
 - `scripts/verify_environment.py` — prints Python/pandas/NumPy/Matplotlib versions to validate the toolchain (runnable from any directory).
-- `data/patients.csv` — the patient cohort dataset (real project data, do not delete).
+- [patients.csv](../Datasets/01_Hospital_Data_Setup/patients.csv) — the patient cohort dataset (real project data, do not delete).
 - `notebooks/patients_analysis.ipynb` — ingests the CSV, computes descriptive statistics, draws the TP2 `plt.plot` of Cholesterol vs. Age, and an Age-vs-Cholesterol scatter colored by Blood Pressure.
 
 ## Run
